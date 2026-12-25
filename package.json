@@ -47,7 +47,7 @@
         "@prisma/adapter-pg": "7.10.0",
         "@prisma/client": "7.10.0",
         "axios": "^1.10.0",
-        "bullmq": "^5.34.0",
+        "bullmq": "^6.9.0",
         "cheerio": "^1.2.0",
         "dayjs": "^1.11.19",
         "dotenv": "^16.5.0",
